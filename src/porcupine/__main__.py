@@ -24,14 +24,6 @@ with HandLandmarker.create_from_options(options) as landmarker:
 
         frame = cv2.flip(frame, 1)
         cv2.imshow("lol", frame)
-        print(
-            "shape:", frame.shape,
-            "mean:", frame.mean(),
-            "min:", frame.min(),
-            "max:", frame.max()
-        )
-
-        cv2.imwrite("/tmp/camera_test.png", frame)
 
         if cv2.waitKey(1) & 0xFF == ord('q'):
             break
